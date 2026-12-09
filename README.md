@@ -7,7 +7,7 @@
 <h3 align="center">One Home. One Control Center.</h3>
 
 <p align="center">
-  A Frutiger Aero-inspired Android control-center concept for the Adriatec smart-home ecosystem.
+  An Android control-center application for the Adriatec smart-home ecosystem.
 </p>
 
 ---
@@ -23,7 +23,7 @@ The project is being developed as part of the Adriatec smart-home ecosystem, wit
 - **VIDAA TV control:** remote-control actions and quick controls for Hisense VIDAA televisions.
 - **Ubuntu desktop bridge:** local desktop control and live system metrics through a companion bridge service.
 - **Bilingual interface:** Turkish and English.
-- **Visual design:** custom Frutiger Aero-inspired interface and device artwork.
+- **Interface:** device dashboards and remote-control screens.
 
 ### Development status
 
@@ -37,14 +37,6 @@ The VIDAA TV controls and Ubuntu bridge are implemented. Other dashboard areasâ€
 | Adriatec Sea Bridge | Local service for supported devices and desktop services | In development |
 | Adriatec Sea Cloud | Secure remote access and account services | Planned |
 | Adriatec Sea Home | Customer-facing home dashboard | Planned |
-
-## Visual direction
-
-The interface uses a bright, glass-inspired visual language influenced by Frutiger Aero, with custom backgrounds and device artwork.
-
-<p align="center">
-  <img src="assets/vidaaremote-aero-wallpaper.webp" alt="Adriatec Sea interface background" width="720">
-</p>
 
 ## Roadmap
 
