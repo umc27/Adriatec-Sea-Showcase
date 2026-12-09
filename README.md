@@ -1,4 +1,4 @@
-# Adriatec Sea
+# Adriatec Control Center
 
 <p align="center">
   <img src="assets/adriatec-logo.png" alt="Adriatec logo" width="180">
@@ -7,16 +7,30 @@
 <h3 align="center">One Home. One Control Center.</h3>
 
 <p align="center">
-  An Android control-center application for the Adriatec smart-home ecosystem.
+  The foundation of Adriatec Control Center — a cross-platform control ecosystem, with Android and Linux versions ready.
 </p>
 
 ---
 
 ## Overview
 
-**Adriatec Sea** is an Android application concept designed to bring supported home devices and desktop controls into one clear interface.
+**Adriatec Control Center** is the shared software foundation and control platform behind Adriatec's connected-home and device-management ecosystem. It brings supported smart-home devices, televisions, computers and local services together under one control experience.
 
-The project is being developed as part of the Adriatec smart-home ecosystem, with a focus on a consistent user experience across local devices and future connected services.
+The platform is not just a standalone mobile app. It is designed as a broader, modular control-center architecture: Android and Linux implementations are ready, while Windows, macOS and iOS versions are in progress.
+
+**Adriatec Sea** is the Android application and user-facing control interface built on this foundation. The Linux implementation provides the companion desktop-side capabilities and local bridge services that connect the control experience to supported systems.
+
+The long-term direction is a consistent control layer across operating systems, devices and locations — with local control as a foundation and secure remote services as a future expansion.
+
+## Platform status
+
+| Platform | Status | Role |
+|---|---|---|
+| Android | **Ready** | Adriatec Sea mobile control application |
+| Linux | **Ready** | Desktop-side control capabilities and local bridge services |
+| Windows | **In progress** | Desktop control implementation |
+| macOS | **In progress** | Desktop control implementation |
+| iOS | **In progress** | Mobile control application |
 
 ## Screenshots
 
@@ -28,34 +42,38 @@ The project is being developed as part of the Adriatec smart-home ecosystem, wit
   <img src="assets/screenshots/Screenshot_20261209_222528.jpg" width="100" alt="Adriatec Sea screenshot 5">
 </p>
 
-## Current implementation
+## Current capabilities
 
 - **VIDAA TV control:** Remote-control actions and quick controls for Hisense VIDAA televisions.
-- **Ubuntu desktop bridge:** Local desktop control and live system metrics through a companion bridge service.
+- **Linux desktop bridge:** Local desktop control and live system metrics through the companion bridge service.
 - **Bilingual interface:** Turkish and English.
-- **Interface:** Device dashboards and remote-control screens.
+- **Unified control experience:** Device dashboards and remote-control screens designed as part of a wider control-center platform.
 
-### Development status
+### Integration status
 
-The VIDAA TV controls and Ubuntu bridge are implemented. Other dashboard areas—including lighting, curtains, door access, climate control and household appliances—are currently interface concepts and are not yet connected to live device integrations.
+The Android application and Linux-side foundation are ready. VIDAA TV control and the Ubuntu/Linux bridge are implemented. Other dashboard areas — including lighting, curtains, door access, climate control and household appliances — are part of the platform's planned integration scope and are not yet connected to live device integrations.
 
-## Product direction
+## Adriatec Control Center architecture
 
 | Component | Purpose | Status |
 |---|---|---|
-| Adriatec Sea | Android control-center app | Completed |
-| Adriatec Sea Bridge | Local service for supported devices and desktop services | Completed |
-| Adriatec Sea Cloud | Secure remote access and account services | Planned |
-| Adriatec Sea Home | Customer-facing home dashboard | Planned |
+| Adriatec Control Center | Shared platform foundation and control architecture | **Core foundation ready** |
+| Adriatec Sea | Android application and user-facing control interface | **Ready** |
+| Adriatec Linux | Linux desktop-side capabilities and local bridge services | **Ready** |
+| Adriatec Windows | Windows desktop implementation | **In progress** |
+| Adriatec macOS | macOS desktop implementation | **In progress** |
+| Adriatec iOS | iPhone application | **In progress** |
+| Adriatec Cloud | Secure remote access, synchronization and account services | Planned |
 
 ## Roadmap
 
+- Complete Windows, macOS and iOS implementations.
 - Strengthen bridge authentication and device pairing.
 - Add Tuya / Smart Life integration and real device-state reporting.
 - Introduce scenes and automation rules.
-- Expand energy monitoring and security integrations.
+- Expand energy monitoring, security and access-control integrations.
 - Add multi-home support, customer accounts and installer onboarding.
-- Explore an optional secure cloud relay.
+- Explore an optional secure cloud relay for remote access.
 
 ## Important
 
@@ -65,14 +83,14 @@ The project name, branding, artwork and product materials are presented for port
 
 ---
 
-**Adriatec Sea** · A project by **Adriatec**
+**Adriatec Control Center** · A platform by **Adriatec**
 
-- **Adriatec Sea** — Android control-center app.
-- **Adriatec Sea Bridge** — Local service connecting the app to supported devices and desktop services.
-- **Adriatec Sea Cloud** — Planned secure remote access and account services.
-- **Adriatec Sea Home** — Planned customer-facing home dashboard.
+- **Adriatec Sea** — Android application.
+- **Adriatec Linux** — Linux desktop-side implementation and local bridge services.
+- **Adriatec Windows / macOS / iOS** — Implementations in progress.
+- **Adriatec Cloud** — Planned secure remote access and account services.
 
-## Build
+## Android build
 
 Requirements: JDK 21, Android SDK 36 and Gradle 8.11.1 / compatible Android Gradle Plugin.
 
@@ -97,7 +115,7 @@ Configure the desktop user, command-runner location and runtime environment for 
 
 ## Security
 
-This prototype uses a shared bridge key over a local HTTP connection.
+The current prototype uses a shared bridge key over a local HTTP connection.
 
 Before customer deployment, implement:
 
