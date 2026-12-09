@@ -21,11 +21,11 @@ The project is being developed as part of the Adriatec smart-home ecosystem, wit
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/Screenshot_20261209_222257.jpg" width="19%" alt="Adriatec Sea screenshot 1">
-  <img src="assets/screenshots/Screenshot_20261209_222302.jpg" width="19%" alt="Adriatec Sea screenshot 2">
-  <img src="assets/screenshots/Screenshot_20261209_222508.jpg" width="19%" alt="Adriatec Sea screenshot 3">
-  <img src="assets/screenshots/Screenshot_20261209_222516.jpg" width="19%" alt="Adriatec Sea screenshot 4">
-  <img src="assets/screenshots/Screenshot_20261209_222528.jpg" width="19%" alt="Adriatec Sea screenshot 5">
+  <img src="assets/screenshots/Screenshot_20261209_222257.jpg" width="70" alt="Adriatec Sea screenshot 1">
+  <img src="assets/screenshots/Screenshot_20261209_222302.jpg" width="70" alt="Adriatec Sea screenshot 2">
+  <img src="assets/screenshots/Screenshot_20261209_222508.jpg" width="70" alt="Adriatec Sea screenshot 3">
+  <img src="assets/screenshots/Screenshot_20261209_222516.jpg" width="70" alt="Adriatec Sea screenshot 4">
+  <img src="assets/screenshots/Screenshot_20261209_222528.jpg" width="70" alt="Adriatec Sea screenshot 5">
 </p>
 
 ## Current implementation
