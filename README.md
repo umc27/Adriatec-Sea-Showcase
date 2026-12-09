@@ -43,8 +43,8 @@ The VIDAA TV controls and Ubuntu bridge are implemented. Other dashboard areasâ€
 
 | Component | Purpose | Status |
 |---|---|---|
-| Adriatec Sea | Android control-center app | In development |
-| Adriatec Sea Bridge | Local service for supported devices and desktop services | In development |
+| Adriatec Sea | Android control-center app | Completed |
+| Adriatec Sea Bridge | Local service for supported devices and desktop services | Completed |
 | Adriatec Sea Cloud | Secure remote access and account services | Planned |
 | Adriatec Sea Home | Customer-facing home dashboard | Planned |
 
